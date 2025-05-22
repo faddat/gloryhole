@@ -1,0 +1,12 @@
+[package]
+name = "network_visualizer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+nannou = "0.16"
+get_if_addrs = "0.5"
+pcap = "1.1.0"
+dns-parser = "0.8.0"
+rand = "0.8"
+noise = "0.8"
